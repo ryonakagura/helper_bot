@@ -5,8 +5,8 @@ from openai import OpenAI
 # === CONFIG ===
 import os
 
-TELEGRAM_TOKEN = os.getenv("8689273171:AAHHQh4sjFTBWr7Q5VVeSsrcbYFwQYy1Hzc")
-OPENAI_API_KEY = os.getenv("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")
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 
 client = OpenAI(api_key=OPENAI_API_KEY)
 
